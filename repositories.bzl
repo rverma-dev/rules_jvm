@@ -50,9 +50,9 @@ def contrib_rules_jvm_deps():
     maybe(
         http_archive,
         name = "rules_jvm_external",
-        sha256 = "4e350bc50d2b36201728143b6cb8f57d55b1bf6c6a7629bcd9963a2ef5f707ca",
-        strip_prefix = "rules_jvm_external-39dcd72d72769acee2f02b869843259683f346c3",
-        url = "https://github.com/bazelbuild/rules_jvm_external/archive/39dcd72d72769acee2f02b869843259683f346c3.zip",
+        sha256 = "1a273ed01dd5835b5b3b69920226d306265b7fa1645face90b8d5a6dcf0d74d9",
+        strip_prefix = "rules_jvm_external-fa1aa4d96a99bc4855ae3e81ab4f28ec0d252a8a",
+        url = "https://github.com/bazelbuild/rules_jvm_external/archive/fa1aa4d96a99bc4855ae3e81ab4f28ec0d252a8a.zip",
     )
 
 def contrib_rules_jvm_gazelle_deps():
