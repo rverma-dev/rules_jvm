@@ -2,7 +2,7 @@ module github.com/bazel-contrib/rules_jvm
 
 go 1.22.9
 
-toolchain go1.24.1
+toolchain go1.27.5
 
 require (
 	github.com/aristanetworks/goarista v0.0.0-20250211154211-46edb1645c7a
